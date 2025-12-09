@@ -1,0 +1,7 @@
+services:
+  cosmos:
+    image: mcr.microsoft.com/cosmosdb/linux/azure-cosmos-emulator
+
+    ports:
+      - 127.0.0.1:8081:8081
+      - 127.0.0.1:10250-10255:10250-10255
